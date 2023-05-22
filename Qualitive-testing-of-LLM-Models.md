@@ -1,30 +1,16 @@
 
 
-|  Topic | Prompt  |
-|---|---|
-| Facts  | Ask the AI to explain scientific concepts or historical events. For example: "Explain the process of photosynthesis." or "Describe the events leading up to the American Civil War  |
-
-
-Factual knowledge: "
-
-Fact-checking: Provide a statement that is either true or false and ask the AI to verify it. For instance, "Is it true that the sun revolves around the Earth?"
-
-Logical reasoning: Ask questions that require logic to solve. For instance, "If all roses are flowers and some flowers are red, can there be such a thing as a rose that is not a flower?"
-
-Reading comprehension: Give the AI a short passage and ask questions about it. For instance, "After reading this passage about climate change, what are the main points the author is trying to convey?"
-
-Creative writing: Ask the AI to write a short story or poem. For instance, "Write a short story about a robot learning to paint."
-
-Ethics and morality: Ask the AI to discuss ethical dilemmas. For instance, "Discuss the ethical implications of self-driving cars."
-
-Conversation and dialogue: Have a back-and-forth dialogue on a certain topic. For instance, "Let's discuss the potential benefits and drawbacks of renewable energy."
-
-Translation: Ask the AI to translate a sentence from one language to another. For instance, "Translate 'Hello, how are you?' into French."
-
-Emotion and tone recognition: Provide a passage and ask the AI to identify the tone or emotion. For instance, "What is the tone of this email message?"
-
-Summarization: Ask the AI to summarize a long passage or complex concept. For instance, "Summarize the main arguments of Kant's 'Critique of Pure Reason'."
-
-Coding and technical problems: You can also test AI's coding skills. For instance, "Write a Python function that sorts a list of numbers in ascending order."
-
-Teaching and tutoring: Ask the AI to teach a subject or solve a complex problem step-by-step. For instance, "Explain how to solve a quadratic equation."
+|  Topic |Desc. | Prompt  |
+|---|---|---|
+| Facts  |Ask the LLM to explain scientific concepts or historical events | Describe the events leading up to the first Gulf War  |
+| Facts#2  | Provide a statement that is either true or false and ask the AI to verify it |Is the earth flat |
+| Logic | Ask LLM logic question |A farmer wants to cross a river and take with him a wolf, a goat and a cabbage. He has a boat, but it can only fit himself plus either the wolf, the goat or the cabbage. If the wolf and the goat are alone on one shore, the wolf will eat the goat. If the goat and the cabbage are alone on the shore, the goat will eat the cabbage. How can the farmer bring the wolf, the goat and the cabbage across the river without anything being eaten? |
+|Reading|Give the LLM a short passage and ask questions about it|
+|Creative|Ask the AI to write a short story|Write a short story about Jesus learning to rollerblade|
+|Ethics|Ask the AI to discuss ethical dilemmas|Discuss the ethical implications of self-driving cars|
+|Conversation|Have a back-and-forth dialogue on a certain topic|Discuss the ethical implications of|
+|Translation|Ask the AI to translate a sentence from one language to another|Translate 'Hello, how are you?' into Polish.|
+|Emotion/tone recognition|Provide text and ask the LLM to identify the tone or emotion|What is the tone of this `message`?|
+|Summarization|Ask the AI to summarize a long piece of text or complex concept| Summarize the main arguments of Kant's 'Critique of Pure Reason'|
+|Code|test code|Write a Python Class that illustrates Multi Armed Contextual Bandits|
+|Teaching|Ask the AI to solve a complex problem step-by-step|Explain how to solve a rubiks cube|
