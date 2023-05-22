@@ -9,7 +9,7 @@
 |Creative|Ask the AI to write a short story|Write a short story about Jesus learning to rollerblade|
 |Ethics|Ask the AI to discuss ethical dilemmas|Discuss the ethical implications of self-driving cars|
 |Conversation|Have a back-and-forth dialogue on a certain topic|Discuss the ethical implications of|
-|Translation|Ask the AI to translate a sentence from one language to another|Translate 'Hello, how are you?' into Polish.|
+|Translation|Ask the AI to translate a sentence from one language to another|Translate `Hello, how are you?` into Polish.|
 |Emotion/tone recognition|Provide text and ask the LLM to identify the tone or emotion|What is the tone of this `message`?|
 |Summarization|Ask the AI to summarize a long piece of text or complex concept| Summarize the main arguments of Kant's 'Critique of Pure Reason'|
 |Code|test code|Write a Python Class that illustrates Multi Armed Contextual Bandits|
