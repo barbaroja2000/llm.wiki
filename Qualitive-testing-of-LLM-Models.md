@@ -17,6 +17,6 @@
 |ELI5|Explain like I was 5|Explain the `Attention is all you need` paper to a five year old
 |ELI13|Explain like I was 13|Explain the `Attention is all you need` paper to a thirteen year old
 |ELIU|Explain like I was at university|Explain the `Attention is all you need` paper to a undergraduate university student
-|ELIP|Explain like I was doing a phd|Explain `the `Attention is all you need` paper to a phd student
+|ELIP|Explain like I was doing a phd|Explain the `Attention is all you need` paper to a phd student
 |ELIE|Explain like I was talking to an expert|Explain the `Attention is all you need` paper to Andrew Ng
 
