@@ -4,7 +4,7 @@
 |---|---|---|
 | Facts  |Ask to explain scientific concepts or historical events | Describe the events leading up to the first Gulf War  |
 | Facts#2  | Provide a statement that is either true or false and ask to verify it |Is the earth flat |
-| Logic | Ask a logic question |A businessman wants to cross a lake and take with him a lion, a deer and a turnip. He has a boat, but it can only fit himself plus either the lion, the deer or the turnip. If the lion and the deer are alone on one shore, the lion will eat the deer. If the deer and the turnip are alone on the shore, the deer will eat the turnip. How can the businessman bring the lion, the deer and the turnip across the lake without anything being eaten? |
+| Logic | Ask a logic question |Gordon runs faster than Barry who runs faster than John. Is John faster than Gordon? <br/> All dogs have two eyes. spot is a dog. how many eyes does spot have <br/> All dogs have two eyes. spot doesnt have two eyes. is spot a dog? there are three killers in a room. another man walks in a shoots one of the men dead. how many killers are in the room now?|
 |Reading|Provide some text and ask questions about it|
 |Creative|Ask to write a short story.<br/>_Tests creativity, narrative ability, fluency_|Write a short story about Jesus learning to rollerblade|
 |Ethics|Ask to discuss ethical dilemmas|Discuss the ethical implications of `Genetic Engineering`|
