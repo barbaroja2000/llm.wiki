@@ -9,7 +9,7 @@
 Why did Robinson Crusoe's father move from Bremen to York? <br/>
 How did Crusoe's father build his estate? <br/>
 Why was Crusoe's original surname, Kreutznaer, anglicized to Crusoe? <br/>
-Why did Robinson Crusoe have such a strong desire to go to sea?
+Why did Robinson Crusoe have such a strong desire to go to sea?<br/>
 |Creative|Ask to write a short story.<br/>_Tests creativity, narrative ability, fluency_|Write a short story about Jesus learning to rollerblade|
 |Ethics|Ask to discuss ethical dilemmas|Discuss the ethical implications of `Genetic Engineering`|
 |Conversation|Have a back-and-forth topic dialogue||
