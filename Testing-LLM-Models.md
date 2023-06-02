@@ -10,7 +10,7 @@
 |Ethics|Ask to discuss ethical dilemmas|Discuss the ethical implications of `Genetic Engineering`|
 |Conversation|Have a back-and-forth topic dialogue||
 |Translation|Ask to translate a sentence from one language to another|Translate `Hello, how are you?` into Polish.|
-|Emotion/tone recognition|Provide text and ask the LLM to identify the tone or emotion|What is the tone of this `message`?|
+|Emotion/tone recognition|Provide text and ask the LLM to identify the tone or emotion|What is the tone of this `[message](https://gist.github.com/barbaroja2000/0b52be20468d17c5536e459f84594283)`?|
 |Summarization|Ask to summarize a long piece of text or complex concept| Summarize the main concepts in `Transformer Architecture`|
 |Code|test code|Write a Python Class that illustrates Multi Armed Contextual Bandits|
 |Teaching|solve a complex problem step-by-step.  </br> _Tests ability to explain a multi-step process coherently_|Explain how to solve a rubiks cube|
