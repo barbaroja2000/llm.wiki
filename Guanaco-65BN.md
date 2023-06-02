@@ -3,6 +3,10 @@ https://huggingface.co/TheBloke/guanaco-65B-GPTQ
 
 Prompts suffixed with `consise response only`, except where * indicated.
 
+Tested on:
+1 x RTX 6000 Ada
+14 vCPU 188 GB RAM
+
 ## Topic Dimensions
 
 |  Topic |Prompt. |Response  |
