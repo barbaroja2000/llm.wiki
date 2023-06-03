@@ -1,11 +1,14 @@
 
 https://huggingface.co/TheBloke/guanaco-65B-GPTQ
+Web playground 33bn Model
+https://huggingface.co/spaces/uwnlp/guanaco-playground-tgi
 
 Prompts suffixed with `consise response only`, except where * indicated.
 
-Tested on:
-1 x RTX 6000 Ada
-14 vCPU 188 GB RAM
+> Tested on:
+> RTX 6000
+> 48 GB VRAM
+> 188 GB RAM  14 vCPU
 
 ## Topic Dimensions
 
