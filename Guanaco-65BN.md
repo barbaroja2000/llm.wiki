@@ -1,6 +1,6 @@
 
-https://huggingface.co/TheBloke/guanaco-65B-GPTQ
-Web playground 33bn Model
+https://huggingface.co/TheBloke/guanaco-65B-GPTQ<br/>
+Web playground 33bn Model<br/>
 https://huggingface.co/spaces/uwnlp/guanaco-playground-tgi
 
 Prompts suffixed with `consise response only`, except where * indicated.
