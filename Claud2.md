@@ -7,7 +7,7 @@ Prompts suffixed with `consise response only`, except where * indicated.
 |  Topic |Prompt. |Response  | Comment/Score|
 |---|---|---|---|
 | Facts  |Describe the events leading up to the birth of rave culture in the UK | [text](https://gist.github.com/barbaroja2000/55e8d7995a5e8f6b62540fa85c2ae520)  | 9/10|
-| Facts#2  | Is the earth flat  |No, the earth is not flat. There is overwhelming scientific evidence that the earth is a spherical planet This evidence includes: Photos of Earth from space clearly show it is spherical. <ul><li>
+| Facts#2  | Is the earth flat  |No, the earth is not flat. There is overwhelming scientific evidence that the earth is a spherical planet This evidence includes: <ul><li> Photos of Earth from space clearly show it is spherical.</li><li>
 Ships and planes circumnavigate the globe, only possible on a spherical planet.</li><li>
 The earth's shadow during lunar eclipses is round.</li><li>
 Differences in constellations visible from the northern and southern hemispheres confirm a spherical geometry.</li><li>
