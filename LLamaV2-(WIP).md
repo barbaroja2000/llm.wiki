@@ -1,5 +1,4 @@
-https://huggingface.co/spaces/ysharma/Explore_llamav2_with_TGI<br/>
-[Web playground 33bn Model<br/>](https://huggingface.co/meta-llama/Llama-2-70b-chat-hf)<br/>
+https://huggingface.co/chat
 
 Prompts suffixed with `consise response only`, except where * indicated.
 
